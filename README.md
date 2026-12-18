@@ -6,6 +6,10 @@
 
 A component-based personal portfolio practice project built with **React** and **Vite**. The current version focuses on a home introduction, animated role text, navigation and a skills section.
 
+## Demo status
+
+No public deployment of this practice repository has been verified yet. Use the local setup instructions below to run the project.
+
 ## Current features
 
 - Navigation component.
