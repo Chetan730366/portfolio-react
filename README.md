@@ -1,5 +1,9 @@
 # React Portfolio Practice Project
 
+![Portfolio profile portrait asset](https://raw.githubusercontent.com/Chetan730366/portfolio-react/main/src/assets/personal.png)
+
+> Portrait asset used in the portfolio home section. The repository currently documents this as a practice build.
+
 A component-based personal portfolio practice project built with **React** and **Vite**. The current version focuses on a home introduction, animated role text, navigation and a skills section.
 
 ## Current features
