@@ -6,9 +6,11 @@
 
 A component-based personal portfolio practice project built with **React** and **Vite**. The current version focuses on a home introduction, animated role text, navigation and a skills section.
 
-## Demo status
+## Live demo
 
-No public deployment of this practice repository has been verified yet. Use the local setup instructions below to run the project.
+[Open the deployed React portfolio](https://chetan730366.github.io/portfolio-react/)
+
+The demo is published from this repository using GitHub Pages.
 
 ## Current features
 
