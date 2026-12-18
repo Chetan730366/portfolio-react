@@ -1,5 +1,5 @@
 import React from 'react';
-import "./Headline.css";
+import "./headline.css";
 
 const Headline = () => {
     const services = [
@@ -9,8 +9,7 @@ const Headline = () => {
         "App Design"
     ];
 
-    // We duplicate the list for a seamless infinite scroll effect
-    // हम एक सहज इन्फिनिटी स्क्रॉल प्रभाव के लिए लिस्ट को डुप्लिकेट करते हैं
+    // Duplicate the list to create a seamless scrolling banner.
     const renderList = (items) => (
         <div className='container'>
             {items.map((service, index) => (
